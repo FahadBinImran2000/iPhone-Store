@@ -23,7 +23,7 @@ Here’s how the iPhone models look in the showcase screen:
   <tr>
     <td align="center" style="padding: 20px;">
       <h3>Base Model</h3>
-      <img src="assets/images/iphone_air_mode.png" alt="Base Model" width="300">
+      <img src="assets/images/iphone_base_mode.png" alt="Base Model" width="300">
     </td>
     <td align="center" style="padding: 20px;">
       <h3>Air Model</h3>
